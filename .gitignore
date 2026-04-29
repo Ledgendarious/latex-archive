@@ -1,0 +1,18 @@
+# Obsidian workspace state (volatile, not worth versioning)
+.obsidian/workspace*
+.obsidian/cache
+.obsidian/graph.json
+
+# Trash
+.trash/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*~
+
+# Plugin data that shouldn't be shared (rare; uncomment if needed)
+# .obsidian/plugins/*/data.json
