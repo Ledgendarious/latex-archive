@@ -23,3 +23,13 @@ Cataloging the latex subculture as a research archive. Schema-driven, slow accum
 
 - Pornographic content
 - Private individual data
+
+## What this vault interacts with
+
+- GitHub remote: `git@github.com:Ledgendarious/latex-archive.git`
+- Obsidian Sync: **disabled** (per 2026-04-29 incident; see `Synton-Lab/meta/ROADMAP.md` Section 7)
+- Time Machine: covered as part of MacBook system backup
+
+## Cowork/git FUSE constraint
+
+Cowork's bash sandbox mounts `/Users/kovko/Solaris/` via FUSE and cannot perform `unlink()` on `.git/objects/tmp_obj_*` or `.git/index.lock`. Consequence: `git init`, `git add`, `git commit`, and `git push` all fail inside Cowork against this workspace. **Do not retry any git operation from Cowork.** All git operations (commit, push, branch management) must run from Martin's macOS Terminal, where SSH keys and full filesystem permissions are available. This was discovered during Phase 1a scaffolding (2026-04-29).
